@@ -19,16 +19,22 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 # Code
 
 # Result
- **test case 1** 
+>**test case 1** 
 - size: text1 > text2,   
 - block: text1 = text2,   
 - date: text1 = text2,   
 - time: text1 = text2   
 
- 결과 화면   
-<img width="400" alt="1" src="https://user-images.githubusercontent.com/63152915/82042692-4ce56280-96e5-11ea-8cfa-f3cc08e6febf.png">
+**결과 화면**   
+<img width="400" alt="1" src="https://user-images.githubusercontent.com/63152915/82042692-4ce56280-96e5-11ea-8cfa-f3cc08e6febf.png">   
 
+>**test case 2**
+- size: text1  > text2,
+- block: text1 > text2, 
+- date: text1 = text2, 
+- time: text1 = text2
 
+ 
 # References
 * [PULL request에서 발생하는 충돌 해결](https://planbs.tistory.com/entry/Git-Pull-request%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%B6%A9%EB%8F%8C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)   
 * [stat 구조체](https://bodamnury.tistory.com/38)   
