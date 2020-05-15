@@ -14,7 +14,8 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 * 2020-05-12 기능별 milestone 및 issue 작성  
   + 구조체 조사   
   + milestone에 조사한 내용을 기록
-  + issue를 통해 팀원들과 소통
+  + issue를 통해 팀원들과 소통  
+#
 * 2020-05-13 기능별 구현, README 작성   
   + 팀원별 분담한 code 작성
   + code와 Testing결과를 milestone에 기록
