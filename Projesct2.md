@@ -3,7 +3,7 @@
 * [**Introduction**](#Introduction) 
 * [**Updates**](#Updates)
 * [**Code**](#Code)
-* [**Rseult**](#Rseult)
+* [**Result**](#Result)
 * [**References**](#References)
 ***
 
