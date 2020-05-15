@@ -34,7 +34,7 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 - date: text1 = text2, 
 - time: text1 = text2
 
-**결과 화면**
+**결과 화면**   
 <img width="400" alt="KakaoTalk_20200515_192335121" src="https://user-images.githubusercontent.com/63152915/82043094-f3316800-96e5-11ea-9b92-f0f29c737920.png">   
 
 >**test case 3**
@@ -43,7 +43,7 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 - date: text1 = text2,
 - time: text1(early) < text2
 
-**결과 화면**
+**결과 화면**   
 <img width="400" alt="3" src="https://user-images.githubusercontent.com/63152915/82043228-32f84f80-96e6-11ea-8ee8-3310b9084677.png">
 
 >**test case 4**
@@ -52,8 +52,8 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 - date: text1 = text2,
 - time: text1 = text2
 
-**결과 화면**
-<img width="400" alt="4" src="https://user-images.githubusercontent.com/63152915/82043384-75219100-96e6-11ea-8833-5d6d85faaf2c.png">
+**결과 화면**   
+<img width="400" alt="4" src="https://user-images.githubusercontent.com/63152915/82043384-75219100-96e6-11ea-8833-5d6d85faaf2c.png">   
 
 
  
