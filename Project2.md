@@ -55,6 +55,23 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 **결과 화면**   
 <img width="400" alt="4" src="https://user-images.githubusercontent.com/63152915/82043384-75219100-96e6-11ea-8833-5d6d85faaf2c.png">   
 
+>**test case 5**
+- size: text1 = text2,
+- block: text1 = text2,
+- date: text1 = text2,
+- time: text1 > text2(early)
+
+**결과 화면**   
+<img width="400" alt="55555" src="https://user-images.githubusercontent.com/63152915/82043600-d6496480-96e6-11ea-99ee-7fa3fdbe0e87.png">
+
+>**test case 6**
+-size text2 > text1
+-block text2 > text1
+-date text1(early) < text2
+-time text1(early) < text2
+
+**결과 화면**   
+![666](https://user-images.githubusercontent.com/63152915/82043701-05f86c80-96e7-11ea-9f35-e88d05ed13fe.png)
 
  
 # References
