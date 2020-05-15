@@ -34,6 +34,28 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 - date: text1 = text2, 
 - time: text1 = text2
 
+**결과 화면**
+<img width="400" alt="KakaoTalk_20200515_192335121" src="https://user-images.githubusercontent.com/63152915/82043094-f3316800-96e5-11ea-9b92-f0f29c737920.png">   
+
+>**test case 3**
+- size: text1 > text2,
+- block: text1 > text2,
+- date: text1 = text2,
+- time: text1(early) < text2
+
+**결과 화면**
+<img width="400" alt="3" src="https://user-images.githubusercontent.com/63152915/82043228-32f84f80-96e6-11ea-8ee8-3310b9084677.png">
+
+>**test case 4**
+- size: text1 <  text2,
+- block: text1 < text2,
+- date: text1 = text2,
+- time: text1 = text2
+
+**결과 화면**
+<img width="400" alt="4" src="https://user-images.githubusercontent.com/63152915/82043384-75219100-96e6-11ea-8833-5d6d85faaf2c.png">
+
+
  
 # References
 * [PULL request에서 발생하는 충돌 해결](https://planbs.tistory.com/entry/Git-Pull-request%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%B6%A9%EB%8F%8C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)   
