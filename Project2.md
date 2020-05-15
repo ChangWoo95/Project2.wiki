@@ -80,3 +80,5 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 * [tm 구조체](http://blog.naver.com/PostView.nhn?blogId=ahalinux&logNo=220795061729)
 * [localtime_r() 함수](https://www.it-note.kr/136)
 * [fatal: I don't handle protocol 'http'](https://stackoverflow.com/questions/30474447/git-fatal-i-dont-handle-protocol-http)
+* [마크다운 사용법1](https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/)
+* [마크다운 사용법2](https://gist.github.com/ihoneymon/652be052a0727ad59601)
