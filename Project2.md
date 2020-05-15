@@ -27,7 +27,7 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 
 >**Case1 결과 화면**   
 <img width="400" alt="1" src="https://user-images.githubusercontent.com/63152915/82042692-4ce56280-96e5-11ea-8cfa-f3cc08e6febf.png">   
-
+<br/>
 
 >### **Test Case 2**
 - size: text1  > text2,
