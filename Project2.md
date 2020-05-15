@@ -19,7 +19,7 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 # Code
 
 # Result
->## **Test Case 1** ## 
+>## **Test Case 1** 
 - size: text1 > text2,   
 - block: text1 = text2,   
 - date: text1 = text2,   
