@@ -71,7 +71,7 @@ Ubuntu18.04 버전으로 진행하였으며, 팀원별로 각각 구현할 기�
 -time text1(early) < text2
 
 **결과 화면**   
-![666](https://user-images.githubusercontent.com/63152915/82043701-05f86c80-96e7-11ea-9f35-e88d05ed13fe.png)
+<img width="400" alt="666" src=https://user-images.githubusercontent.com/63152915/82043701-05f86c80-96e7-11ea-9f35-e88d05ed13fe.png>
 
  
 # References
